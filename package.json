@@ -20,6 +20,6 @@
   "homepage": "https://github.com/dtt101/js-error-scanner#readme",
   "dependencies": {
     "p-limit": "^6.2.0",
-    "playwright": "^1.52.0"
+    "playwright": "^1.55.1"
   }
 }
